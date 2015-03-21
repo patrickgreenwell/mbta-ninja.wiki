@@ -1,1 +1,1 @@
-Welcome to the mbta-ninja wiki!
+Take a look at the [Code Base Overview](./Code-Base-Overview)
